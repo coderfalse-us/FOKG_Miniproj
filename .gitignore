@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+evidence_cache.json
+.venv/
+venv/
